@@ -1,0 +1,27 @@
+# Bases de datos
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Cachés y artefactos de Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Reportes generados (la carpeta se conserva con .gitkeep)
+output/*
+!output/.gitkeep
+
+# Editor / SO
+.vscode/
+.idea/
+Thumbs.db
